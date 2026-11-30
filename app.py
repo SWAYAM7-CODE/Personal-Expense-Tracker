@@ -38,7 +38,7 @@ class Category(db.Model):
 class Transaction(db.Model):
     __tablename__ = "transactions"
     id = db.Column(db.Integer, primary_key=True)
-    user_id = db.Column(db.Integer, db.ForeignKey("user.id"), nullable=False, index=True)
+    user_id = db.Column(db.Integer, db.ForeignKey("users.id"), nullable=False, index=True)
     amount = db.Column(db.Numeric(12, 2), nullable=False)
     category = db.Column(db.String(60), nullable=False)
     description = db.Column(db.String(255), nullable=False, default="")
