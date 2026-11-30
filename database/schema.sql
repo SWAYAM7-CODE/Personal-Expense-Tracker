@@ -1,5 +1,4 @@
-CREATE DATABASE IF NOT EXISTS expense_tracker CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
-USE expense_tracker;
+
 
 CREATE TABLE users (
   id INT AUTO_INCREMENT PRIMARY KEY,
